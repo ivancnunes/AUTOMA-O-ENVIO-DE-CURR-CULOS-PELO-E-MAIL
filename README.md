@@ -8,7 +8,7 @@
 
 
 ## FUNCIONALIDADES
-- Recebe o e-mail o e-mail do distinatário via input()
+- Recebe o e-mail o do distinatário via input()
 - Receber o nome da vaga desejada
 - Abre automaticamente o Google Chrome
 - Acessa o Gmail (necessário já estar logado)
